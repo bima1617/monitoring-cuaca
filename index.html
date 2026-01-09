@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Monitoring Cuaca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌦️ Monitoring Cuaca</h1>
+    
+    <input type="text" id="city" placeholder="Masukkan nama kota">
+    <button onclick="getWeather()">Cek Cuaca</button>
+
+    <div class="weather-box" id="weather">
+        <p>Kota: <span id="name">-</span></p>
+        <p>Suhu: <span id="temp">-</span> °C</p>
+        <p>Cuaca: <span id="desc">-</span></p>
+        <p>Kelembaban: <span id="humidity">-</span>%</p>
+        <p>Angin: <span id="wind">-</span> m/s</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
